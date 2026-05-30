@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <name>Pianos</name>
+        <image>/assets/p-1.png</image>
+    </product>
+    <product>
+        <name>Clavier</name>
+        <image>/assets/p-2.png</image>
+    </product>
+    <product > 
+        <name>Guitars, Basses et Amplis</name>
+        <image>/assets/p-3.png</image>
+    </product>
+    <product>
+        <name>Batteries</name>
+        <image>/assets/p-4.png</image>
+    </product>
+    <product>
+        <name>Instruments à vent</name>
+        <image>/assets/p-5.png</image>
+    </product>
+    <product>
+        <name>String</name>
+        <image>/assets/p-6.png</image>
+    </product>
+    <product>
+        <name>Percussion d'orchestre</name>
+        <image>/assets/p-7.png</image>
+    </product>
+    <product>
+        <name>Instruments de défilé</name>
+        <image>/assets/p-8.png</image>
+    </product>
+    <product>
+        <name>Instruments de loisir électronique</name>
+        <image>/assets/p-9.png</image>
+    </product>
+</products>

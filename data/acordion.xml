@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pianos>
+    <hybrids>
+        <piano>Piano Hybride 1</piano>
+        <piano>Piano Hybride 2</piano>
+    </hybrids>
+    <numerique>
+        <piano>Piano Numérique 1</piano>
+        <piano>Piano Numérique 2</piano>
+    </numerique>
+</pianos>

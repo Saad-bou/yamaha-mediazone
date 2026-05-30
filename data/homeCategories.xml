@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<f_categories>
+  <category>
+    <name>Nouveautés</name>
+    <link>#</link>
+    <type>main</type>
+  </category>
+  <category>
+    <name>Produits</name>
+    <link>#</link>
+    <type>main</type>
+  </category>
+  <category>
+    <name>Meilleures ventes</name>
+    <link>#</link>
+    <type>main</type>
+  </category>
+  <category>
+    <name>Service après vente</name>
+    <link>#</link>
+    <type>main</type>
+  </category>
+</f_categories>

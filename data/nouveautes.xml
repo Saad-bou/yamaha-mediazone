@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nouveautes>
+    <produit >
+        <nom>YAMAHA FG9R GUITARE FOLK ELECTRO NATURELLE</nom>
+        <image>/assets/i-1.png</image>
+        <description>Fabriquée à la main au Japon, la guitare acoustique....</description>
+        <prix>3 5990,00Dh</prix>
+    </produit>
+    <produit>
+        <nom>YAMAHA PSR EW425 CLAVIER ARRANGEUR</nom>
+        <image>/assets/i-2.png</image>
+        <description>La série PSR-EW400 est un excellent instrument....</description>
+        <prix>5 499,00Dh</prix>
+    </produit>
+    <produit>
+        <nom>Yamaha YAS-875 Saxophone alto</nom>
+        <image>/assets/i-3.png</image>
+        <description>Saxophone Alto en Mib, verni gravé, livré complet....</description>
+        <prix>2 2480,00Dh</prix>
+    </produit>
+</nouveautes>

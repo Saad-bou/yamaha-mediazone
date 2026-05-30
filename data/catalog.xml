@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <category slug="pianos">
+    <name>Pianos</name>
+    <image>./assets/p-1.png</image>
+    <hero>./assets/piano.jpg</hero>
+    <keywords>piano acoustique hybride numérique queue droit</keywords>
+    <item slug="yamaha-cfx">
+      <name>YAMAHA CFX</name>
+      <subtitle>Pianos à queue</subtitle>
+      <image>./assets/s7x.jpg</image>
+      <price>94 822,000 DH</price>
+      <description>Conçu pour les plus grandes scènes du monde, le CFX incarne l'excellence Yamaha en matière de piano à queue de concert.</description>
+      <keywords>cfx concert queue scène</keywords>
+      <gallery>./assets/s7x.jpg|./assets/s7x2.jpg|./assets/s7x3.jpg</gallery>
+    </item>
+    <item slug="yamaha-serie-cf">
+      <name>YAMAHA SÉRIE CF</name>
+      <subtitle>Pianos à queue</subtitle>
+      <image>./assets/s7x.jpg</image>
+      <price>94 822,000 DH</price>
+      <description>La série CF offre une richesse harmonique et une projection remarquables pour les pianistes exigeants.</description>
+      <keywords>cf série queue premium</keywords>
+      <gallery>./assets/s7x.jpg|./assets/s7x2.jpg|./assets/s7x3.jpg</gallery>
+    </item>
+    <item slug="yamaha-s7x">
+      <name>YAMAHA S7X</name>
+      <subtitle>Pianos à queue</subtitle>
+      <image>./assets/s7x.jpg</image>
+      <price>72 500,000 DH</price>
+      <description>Piano à queue de prestige alliant tradition artisanale et innovation acoustique Yamaha.</description>
+      <keywords>s7x queue prestige</keywords>
+      <gallery>./assets/s7x.jpg|./assets/s7x2.jpg|./assets/s7x3.jpg</gallery>
+    </item>
+  </category>
+
+  <category slug="claviers">
+    <name>Claviers</name>
+    <image>./assets/p-2.png</image>
+    <hero>./assets/index_4a7375aa756c407d9f29d9fa27dee8d5.webp</hero>
+    <keywords>clavier arrangeur stage synthétiseur</keywords>
+    <item slug="yamaha-psr-ew425">
+      <name>YAMAHA PSR EW425</name>
+      <subtitle>Clavier arrangeur</subtitle>
+      <image>./assets/i-2.png</image>
+      <price>5 499,00 DH</price>
+      <description>La série PSR-EW400 est un excellent instrument pour débuter et progresser avec des sons professionnels.</description>
+      <keywords>psr ew425 arrangeur clavier</keywords>
+      <gallery>./assets/i-2.png</gallery>
+      <featured>true</featured>
+    </item>
+  </category>
+
+  <category slug="guitares">
+    <name>Guitares, Basses et Amplis</name>
+    <image>./assets/p-3.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>guitare basse ampli folk électro acoustique</keywords>
+    <item slug="yamaha-fg9r">
+      <name>YAMAHA FG9R</name>
+      <subtitle>Guitare folk électro naturelle</subtitle>
+      <image>./assets/i-1.png</image>
+      <price>3 599,00 DH</price>
+      <description>Fabriquée à la main au Japon, la guitare acoustique FG9R offre un timbre chaleureux et une finition exceptionnelle.</description>
+      <keywords>fg9r folk électro japonais</keywords>
+      <gallery>./assets/i-1.png</gallery>
+      <featured>true</featured>
+    </item>
+  </category>
+
+  <category slug="batteries">
+    <name>Batteries</name>
+    <image>./assets/p-4.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>batterie percussion kit drum</keywords>
+    <item slug="yamaha-stage-custom">
+      <name>YAMAHA Stage Custom</name>
+      <subtitle>Batterie acoustique</subtitle>
+      <image>./assets/p-4.png</image>
+      <price>12 900,00 DH</price>
+      <description>Kit batterie polyvalent pour scène et studio, reconnu pour sa projection et sa durabilité.</description>
+      <keywords>stage custom batterie kit</keywords>
+      <gallery>./assets/p-4.png</gallery>
+    </item>
+  </category>
+
+  <category slug="instruments-a-vent">
+    <name>Instruments à vent</name>
+    <image>./assets/p-5.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>saxophone trompette flute vent</keywords>
+    <item slug="yamaha-yas-875">
+      <name>Yamaha YAS-875</name>
+      <subtitle>Saxophone alto</subtitle>
+      <image>./assets/i-3.png</image>
+      <price>22 480,00 DH</price>
+      <description>Saxophone alto en Mib, verni gravé, livré complet pour musiciens exigeants.</description>
+      <keywords>yas 875 saxophone alto</keywords>
+      <gallery>./assets/i-3.png</gallery>
+      <featured>true</featured>
+    </item>
+  </category>
+
+  <category slug="strings">
+    <name>Strings</name>
+    <image>./assets/p-6.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>violon alto violoncelle orchestre cordes</keywords>
+    <item slug="yamaha-violon-student">
+      <name>Yamaha Violon Student</name>
+      <subtitle>Violon 4/4</subtitle>
+      <image>./assets/p-6.png</image>
+      <price>4 200,00 DH</price>
+      <description>Violon d'étude avec table en épicéa et finitions soignées pour l'apprentissage.</description>
+      <keywords>violon student cordes</keywords>
+      <gallery>./assets/p-6.png</gallery>
+    </item>
+  </category>
+
+  <category slug="percussions">
+    <name>Percussions d'orchestre</name>
+    <image>./assets/p-7.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>percussion orchestre timbale cymbale</keywords>
+    <item slug="yamaha-concert-percussion">
+      <name>Yamaha Concert Series</name>
+      <subtitle>Percussions orchestre</subtitle>
+      <image>./assets/p-7.png</image>
+      <price>8 750,00 DH</price>
+      <description>Instruments de percussion pour orchestre et ensembles professionnels.</description>
+      <keywords>concert percussion orchestre</keywords>
+      <gallery>./assets/p-7.png</gallery>
+    </item>
+  </category>
+
+  <category slug="defile">
+    <name>Instruments de défilé</name>
+    <image>./assets/p-8.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>défilé fanfare marching</keywords>
+    <item slug="yamaha-marching-brass">
+      <name>Yamaha Marching Brass</name>
+      <subtitle>Instruments de défilé</subtitle>
+      <image>./assets/p-8.png</image>
+      <price>15 300,00 DH</price>
+      <description>Ligne d'instruments optimisés pour défilés et performances en plein air.</description>
+      <keywords>marching brass défilé</keywords>
+      <gallery>./assets/p-8.png</gallery>
+    </item>
+  </category>
+
+  <category slug="loisir">
+    <name>Instruments de loisir électroniques</name>
+    <image>./assets/p-9.png</image>
+    <hero>./assets/banner.png</hero>
+    <keywords>loisir électronique enfant famille</keywords>
+    <item slug="yamaha-ez-series">
+      <name>Yamaha EZ Series</name>
+      <subtitle>Loisir électronique</subtitle>
+      <image>./assets/p-9.png</image>
+      <price>2 990,00 DH</price>
+      <description>Instruments ludiques et accessibles pour découvrir la musique en famille.</description>
+      <keywords>ez loisir électronique</keywords>
+      <gallery>./assets/p-9.png</gallery>
+    </item>
+  </category>
+</catalog>

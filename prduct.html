@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/2.5.0/remixicon.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@4.0/dist/fancybox.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="./assets/elm.css">
+  <link rel="stylesheet" href="./assets/search.css">
+  <title>Produit - Yamaha - mediazone</title>
+</head>
+
+<body data-page="product">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container d-flex justify-content-between align-items-center">
+      <!-- Brand Section -->
+      <a href="index.html" class="navbar-brand d-flex align-items-center" data-home-link>
+        <img src="./assets/logo.png" alt="Logo 1" width="160" height="30" class="logo1">
+        <img src="./assets/yamaha.png" alt="Yamaha" width="120" height="24" class="logo2">
+      </a>
+  
+      <!-- Hamburger Menu for Mobile -->
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i> 
+      </button>
+  
+      <!-- Middle Nav Items -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav d-flex flex-row flex-lg-row flex-column me-auto ms-auto">
+          <li class="nav-item mx-2 mx-lg-2 my-1 my-lg-0">
+            <a class="nav-link" href="#">Nouveautés</a>
+          </li>
+          <li class="nav-item mx-2 mx-lg-2 my-1 my-lg-0 dropdown">
+            <a class="nav-link" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Produits
+            </a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <div class="row">
+                <div class="col-3">
+                  <a class="dropdown-item" href="#">Pianos</a>
+                  <a class="dropdown-item" href="#">Claviers</a>
+                  <a class="dropdown-item" href="#">Guitares, Basses & Amplis</a>
+                  <a class="dropdown-item" href="#">Batteries</a>
+                </div>
+                <div class="col-3">
+                  <a class="dropdown-item" href="#">Instruments à vent</a>
+                  <a class="dropdown-item" href="#">Strings</a>
+                  <a class="dropdown-item" href="#">Percussions d'orchestre</a>
+                  <a class="dropdown-item" href="#">Instruments de défilé</a>
+                </div>
+                <div class="col-3">
+                  <a class="dropdown-item" href="#">Claviers de scène & Synthétiseurs</a>
+                  <a class="dropdown-item" href="#">Instruments de loisir électroniques</a>
+                  <a class="dropdown-item" href="#">Audio & Vidéo</a>
+                  <a class="dropdown-item" href="#">Audio professionnel</a>
+                </div>
+                <div class="col-3">
+                  <a class="dropdown-item" href="#">Headphones</a>
+                  <a class="dropdown-item" href="#">Apps</a>
+                  <a class="dropdown-item" href="#">Communications unifiées</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item mx-2 mx-lg-2 my-1 my-lg-0">
+            <a class="nav-link" href="#">Meilleures ventes</a>
+          </li>
+          <li class="nav-item mx-2 mx-lg-2 my-1 my-lg-0">
+            <a class="nav-link" href="#">Service après vente</a>
+          </li>
+        </ul>
+      </div>
+  
+      <!-- Right Icons -->
+      <div class="icon-container ms-3">
+        <a href="#" class="icon-wrapper border-end">
+          <i class="bi bi-geo-alt"></i>
+          <span class="dot"></span>
+        </a>
+        <a href="#" class="icon-wrapper border-end">
+          <i class="bi bi-bag"></i>
+          <span class="dot"></span>
+        </a>
+        <a href="#" class="search-icon">
+          <i class="bi bi-search"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+  <!--------------------End header--------------------------->
+
+
+  <!--------------------star breadcrumb--------------------------->
+
+  <main id="content" class="brand_shop_page" role="main">
+    <div class="bg-gray-1 py-12 mb-5 brand_shop_cover" style="text-align: center;">
+      <img id="productHeroImg" src="./assets/piano.jpg" alt=""
+        style="width: 100%; height: 300px; object-fit: cover;">
+    </div>
+    <div class="bg-gray-13 bg-md-transparent">
+      <div class="container">
+        <div class="my-md-3">
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-3 flex-nowrap flex-xl-wrap overflow-auto overflow-xl-visible" id="productBreadcrumb">
+              <li class="breadcrumb-item"><a href="index.html">Accueil</a></li>
+              <li class="breadcrumb-item active">…</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!--------------------end breadcrumb--------------------------->
+
+
+  <!--------------------star Product Information------------------>
+
+
+  <div class="container product-container" id="productDetailRoot">
+    <h3 class="fw-bold" id="productTitle">…</h3>
+    <div class="row mt-5">
+      <div class="col-md-6 d-flex flex-column align-items-center">
+
+        <img id="mainImage" src="./assets/s7x.jpg" class="img-fluid" style="width: 100%; max-width: 450px;"
+          alt="Produit Yamaha">
+
+        <div class="d-flex justify-content-center mt-3 flex-wrap" id="productThumbs"></div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="border border-secondary p-4 rounded">
+          <h5 class="fw-bold text-left" id="productBoxTitle">…</h5>
+          <p class="text-left" id="productDescription">…</p>
+          <hr>
+
+          <div class="row row-cols-2 g-3 specifications">
+            <div class="col">
+              <p>Dimensions
+              <p>
+              <ul class="list-unstyled">
+                <li>Hauteur : 103 cm (40 1/2")</li>
+                <li>Largeur : 160 cm (85")</li>
+                <li>Profondeur : 275 cm (97")</li>
+                <li>Poids : 485 kg (1 069 livres)</li>
+              </ul>
+
+              <p>Nombre de clés
+              <p>
+              <ul class="list-unstyled">
+                <li>88 touches</li>
+              </ul>
+
+              <p>Surface des clés
+              <p>
+              <ul class="list-unstyled">
+                <li>Blanc : Ivoire</li>
+                <li>Noir : Ébène</li>
+              </ul>
+            </div>
+
+            <div class="col">
+              <p>Couverture des clés</p>
+              <ul class="list-unstyled">
+                <li>Panneau de repli à fermeture douce</li>
+              </ul>
+
+              <p>Pédales
+              <p>
+              <ul class="list-unstyled">
+                <li>Shift / Sostenuto / Amortisseur</li>
+              </ul>
+
+              <p>Roulettes
+              <p>
+              <ul class="list-unstyled">
+                <li>Grandes roulettes doubles (toutes avec butées)</li>
+              </ul>
+            </div>
+          </div>
+          <hr>
+
+          <p class="price-recommendé text-center mt-3">Prix recommandé</p>
+          <p class="price text-center" id="productPrice">…</p>
+          <div class="text-center">
+            <button class="btn btn-custom">Ajouter au panier</button>
+            <p class="mt-1">Profitez de nos facilités de <strong>crédit à 0%</strong></p>
+            <p class="mt-2">
+              <a href="#" style="color: black;">Voir conditions</a> |
+              <a href="#" style="color: black;">Profitez du financement</a>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!--------------------End Product Information------------------>
+
+
+  <!--------------------Star SIZE COMPARISON------------------>
+
+  <section class="size-comparison">
+    <div class="container mt-5">
+      <div class="row mt-5">
+        <div class="col-md-12 text-left">
+          <h3 class="fw-bold">COMPARAISON DES TAILLES</h3>
+          <img src="/assets/size_comparison_d6b066f0cbcb6da55b77aca887cb0bb8.webp" class="img-fluid mt-3" alt="">
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!--------------------End SIZE COMPARISON------------------>
+
+  <!--------------------Star Concepte------------------------>
+
+  <div class="container content-container">
+    <h2 class="section-title">UNIBODY CONCEPT</h2>
+
+    <p class="sub-title">- MAIN BODY -</p>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <h5 class="card-title">The Rim and Back Posts</h5>
+        <img src="/assets/concept1_mainbody_01_166580ba913c3ed046bb5d1c551fbdc4.avif" alt="The Rim and Back Posts">
+        <p class="card-text">The top one percent of hand-selected beech and mahogany ...</p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h5 class="card-title">The Frame</h5>
+        <img src="/assets/concept2_mainbody_02_5fbaeab31506cb759f3e8dbd4d562ce6.avif" alt="The Frame">
+        <p class="card-text">Every CFX frame is sand casted at our custom frame ...</p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h5 class="card-title">La table d harmonie</h5>
+        <img src="/assets/concept3_mainbody_03_6fae79c2def3c2b21409cb397ab080a6.avif" alt="The Frame">
+        <p class="card-text">Chaque table d harmonie est fabriquee a partir des meilleurs ...</p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h5 class="card-title">Le chevalet</h5>
+        <img src="/assets/concept4_mainbody_04_a104f851e5f46c47700f581e4426db28.avif" alt="The Frame">
+        <p class="card-text">Le chevalet, fabriqué à la main à partir de l’érable le plus ...</p>
+      </div>
+    </div>
+
+    <p class="sub-title">- L ACTION -</p>
+    <div class="row">
+      <div class="col-md-6 mb-4">
+        <h5 class="card-title">The Rim and Back Posts</h5>
+        <img src="/assets/concept5_action_01_70592f4119f16f5c7aafc763db5244f7.webp" alt="The Rim and Back Posts">
+        <p class="card-text">The top one percent of hand-selected beech and mahogany ...</p>
+      </div>
+      <div class="col-md-6 mb-4">
+        <h5 class="card-title">The Frame</h5>
+        <img src="/assets/concept6_action_02_469e0b7984961dc4b5e4e6a5fc33fabc.avif" alt="The Frame">
+        <p class="card-text">Every CFX frame is sand casted at our custom frame ...</p>
+      </div>
+    </div>
+
+    <p class="sub-title">- L exterieur -</p>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <h5 class="card-title">Le couvercle</h5>
+        <img src="/assets/unibody1-concept_exterior_01_36a23af99b80102c72b66506d959b70d.avif" alt="Component 1">
+        <p class="card-text">Description for the first component...</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="card-title">Les pedales</h5>
+        <img src="/assets/unibody2-concept_exterior_02_3b179ad54f02743fe84d21bb2681844c.avif" alt="Component 2">
+        <p class="card-text">Description for the second component...</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="card-title">L apparence</h5>
+        <img src="/assets/unibody3-concept_exterior_03_ea054b5fe710aa2521b9b9a5ea81f88f.avif" alt="Component 3">
+        <p class="card-text">Description for the third component...</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="card-title">Le clavier</h5>
+        <img src="/assets/unibody4-concept_exterior_04_e881cb4e7d88e498ecf0389c325ea0fd.avif" alt="Component 4">
+        <p class="card-text">Description for the fourth component...</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="card-title">Le logo</h5>
+        <img src="/assets/unibody5-concept_exterior_05_bee793b604102cc4442c09e7c1ec5662.webp " alt="Component 5">
+        <p class="card-text">Description for the fifth component...</p>
+      </div>
+      <div class="col-md-4 mb-4">
+        <h5 class="card-title">Le pupitre</h5>
+        <img src="/assets/unibody6-concept_exterior_06_0fc39ba1499ea36aaad39513f775ec48.webp" alt="Component 6">
+        <p class="card-text">Description for the sixth component...</p>
+      </div>
+    </div>
+  </div>
+  <!--------------------End Concepte------------------>
+
+
+  <!--============================== BEGIN: CARD ==============================-->
+  <section class="new">
+    <div class="container">
+      <div class="mt-5">
+        <div class="position-relative">
+          <div class="border-bottom border-color-1 mb-2">
+            <h2 class="nouv">Meilleures ventes</h2>
+          </div>
+
+          <div class="arrow-buttons">
+            <span class="arrow-left">
+              <i class="fa-solid fa-chevron-left"></i> 
+            </span>
+            <span class="arrow-right">
+              <i class="fa-solid fa-chevron-right"></i> 
+            </span>
+          </div>
+
+          <div class="product-row">
+            <!-- cart 1-->
+            <div class="product-item">
+              <div class="product-item__outer h-100">
+                <div class="product-item__inner px-wd-4 p-2 p-md-3">
+                  <div class="product-item__body pb-xl-2">
+                    <div class="mb-2">
+                      <a href="javascript:void(0);" class="d-block text-left product-image">
+                        <img class="img-fluid mx-auto product_new_img" src="/assets/i-1.png" alt="Image Description" />
+                      </a>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0);" class="text1">
+                    <h5>
+                      YAMAHA FG9R<BR>GUITARE FOLK ELECTRO NATURELLE
+                    </h5>
+                    <p class="text2">Fabriquée à la main au Japon, la guitare acoustique....</p>
+                  </a>
+                  <div class="flex-center-between mb-1">
+                    <div class="product-price">
+                      <div class="subprice">Prix recommendé</div>
+                      <div class="prix">3 5990,00Dh</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- cart 2-->
+            <div class="product-item">
+              <div class="product-item__outer h-100">
+                <div class="product-item__inner px-wd-4 p-2 p-md-3">
+                  <div class="product-item__body pb-xl-2">
+                    <div class="mb-2">
+                      <a href="javascript:void(0);" class="d-block text-center product-image">
+                        <img class="img-fluid mx-auto" src="/assets/i-2.png" alt="Image Description" />
+                      </a>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0);" class="text1">
+                    <h5>
+                      YAMAHA PSR EW425 CLAVIER ARRANGEUR
+                    </h5>
+                    <p class="text2">La série PSR-EW400 est un excellent instrument....</p>
+                  </a>
+                  <div class="flex-center-between mb-1">
+                    <div class="product-price">
+                      <div class="subprice">Prix recommendé</div>
+                      <div class="prix">5 499,00Dh</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- cart 3-->
+            <div class="product-item">
+              <div class="product-item__outer h-100">
+                <div class="product-item__inner px-wd-4 p-2 p-md-3">
+                  <div class="product-item__body pb-xl-2">
+                    <div class="mb-2">
+                      <a href="javascript:void(0);" class="d-block text-center product-image">
+                        <img class="img-fluid mx-auto" src="/assets/i-3.png" alt="Image Description" />
+                      </a>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0);" class="text1">
+                    <h5>
+                      Yamaha YAS-875 Saxophone alto
+                    </h5>
+                    <p class="text2">Saxophone Alto en Mib, verni gravé, livré complet....</p>
+                  </a>
+                  <div class="flex-center-between mb-1">
+                    <div class="product-price">
+                      <div class="subprice">Prix recommendé</div>
+                      <div class="prix">2 2480,00Dh</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="product-item">
+              <div class="product-item__outer h-100">
+                <div class="product-item__inner px-wd-4 p-2 p-md-3">
+                  <div class="product-item__body pb-xl-2">
+                    <div class="mb-2">
+                      <a href="javascript:void(0);" class="d-block text-center product-image">
+                        <img class="img-fluid mx-auto product_new_img" src="/assets/i-1.png" alt="Image Description" />
+                      </a>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0);" class="text1">
+                    <h5>
+                      YAMAHA FG9R GUITARE FOLK ELECTRO NATURELLE
+                    </h5>
+                    <p class="text2">Fabriquée à la main au Japon, la guitare acoustique....</p>
+                  </a>
+                  <div class="flex-center-between mb-1">
+                    <div class="product-price">
+                      <div class="subprice">Prix recommendé</div>
+                      <div class="prix">3 5990,00Dh</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="product-item">
+              <div class="product-item__outer h-100">
+                <div class="product-item__inner px-wd-4 p-2 p-md-3">
+                  <div class="product-item__body pb-xl-2">
+                    <div class="mb-2">
+                      <a href="javascript:void(0);" class="d-block text-center product-image">
+                        <img class="img-fluid mx-auto" src="/assets/i-2.png" alt="Image Description" />
+                      </a>
+                    </div>
+                  </div>
+                  <a href="javascript:void(0);" class="text1">
+                    <h5>
+                      YAMAHA PSR EW425 CLAVIER ARRANGEUR
+                    </h5>
+                    <p class="text2">La série PSR-EW400 est un excellent instrument....</p>
+                  </a>
+                  <div class="flex-center-between mb-1">
+                    <div class="product-price">
+                      <div class="subprice">Prix recommendé</div>
+                      <div class="prix">5 499,00Dh</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--============================== END: CARD ==============================-->
+
+  <!-------star Subscribe Form--------->
+  <div class="bg-gray-1 text-white py-3" id="newsletter-holder">
+    <div class="container">
+      <div class="row align-items-center justify-content-between">
+        <div class="col-lg-5 mb-md-3 mb-lg-0">
+          <div class="row">
+            <div class="col">
+              <h6 class="mb-0 text-black font-weight-bold font-size-3">
+                Inscrivez-vous à la newsletter
+              </h6>
+              <p class="mb-0 text-black">
+                Restez au courant de tous nos bons plans et de toutes nos
+                offres.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <form class="js-validate js-form-message position-relative">
+            <label class="w-100 position-relative">
+              <input type="email" class="form-control border-0 height-50 pr-5" name="email" placeholder="E-mail"
+                aria-label="Adresse e-mail" required data-msg="Veuillez saisir une adresse e-mail valide." />
+              <i class="fa-solid fa-magnifying-glass position-absolute text-muted"
+                style="right: 15px; top: 50%; transform: translateY(-50%);"></i>
+            </label>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!------- End Subscribe Form ---------->
+
+  <!------------Star footer--------------->
+  <footer>
+    <div class="pt-8 pb-4 text-white bg-dark">
+      <div class="container mt-1">
+        <div class="row">
+          <!-- Section 1 -->
+          <div class="col-lg-4">
+            <div>
+              <a href="javascript:void(0);" class="d-inline-block">
+                <img src="/assets/logo-white.png" alt="" width="220" />
+              </a>
+              <p class="text-white mt-3">
+                Votre partenaire de confiance de<br> tous vos besoins autour de la<br> marque <strong>Yamaha</strong>
+              </p>
+            </div>
+            <div class="mb-2">
+              <h6 class="mb-3 font-weight-bold">CONTACTEZ-NOUS</h6>
+              <ul class="list-group list-group-flush list-group-borderless mb-0 list-group-transparent">
+                <li class="text_n_title d-flex align-items-center gap-3 mb-2">
+                  <div class="ctr_icon">
+                    <i class="fa-solid fa-phone-volume"></i>
+                  </div>
+                  <div class="text_ctr">
+                    <p class="text-white m-0 p-0">Service client</p>
+                    <h6 class="font-weight-bold font-size-2 m-0 p-0">
+                      +212 537 69 10 69
+                    </h6>
+                  </div>
+                </li>
+                <li class="text_n_title d-flex align-items-center gap-3 mb-2">
+                  <div class="ctr_icon">
+                    <i class="fa-solid fa-phone-volume"></i>
+                  </div>
+                  <div class="text_ctr">
+                    <p class="text-white m-0 p-0">Support technique</p>
+                    <h6 class="font-weight-bold font-size-2 m-0 p-0">
+                      +212 661 96 06 62
+                    </h6>
+                  </div>
+                </li>
+                <li class="text_n_title d-flex align-items-center gap-3">
+                  <div class="ctr_icon">
+                    <i class="fa-solid fa-phone-volume"></i>
+                  </div>
+                  <div class="text_ctr">
+                    <p class="text-white m-0 p-0">Assistance commerciale</p>
+                    <h6 class="font-weight-bold font-size-2 m-0 p-0">
+                      +212 661 44 85 49
+                    </h6>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!-- Section 2 -->
+          <div class="col-lg-8">
+            <div class="row">
+              <!-- Produits Section -->
+              <div class="col-md-4 mb-4 produits-section">
+                <h6 class="mb-3 font-weight-bold">PRODUITS</h6>
+                <div><a href="javascript:void(0);">Pianos</a></div>
+                <div><a href="javascript:void(0);">Claviers</a></div>
+                <div><a href="javascript:void(0);">Guitares, Basses & Amplis</a></div>
+                <div><a href="javascript:void(0);">Batteries</a></div>
+                <div><a href="javascript:void(0);">Instruments à vent</a></div>
+                <div><a href="javascript:void(0);">Cordes</a></div>
+                <div><a href="javascript:void(0);">Percussions d'orchestre</a></div>
+                <div><a href="javascript:void(0);">Instruments de défilé</a></div>
+                <div><a href="javascript:void(0);">Synthétiseurs & Production Musicale</a></div>
+                <div><a href="javascript:void(0);">Instruments de loisir électroniques</a></div>
+              </div>
+
+              <!-- Section Plus D'Informations -->
+              <div class="col-md-4 mb-4 information-section">
+                <h6 class="mb-3 font-weight-bold">PLUS D'INFORMATIONS</h6>
+                <div><a href="javascript:void(0);">Qui sommes nous ?</a></div>
+                <div><a href="javascript:void(0);">Conditions générales d'utilisation</a></div>
+                <div><a href="javascript:void(0);">Conditions générales de vente</a></div>
+                <div><a href="javascript:void(0);">Mentions légales</a></div>
+                <div><a href="javascript:void(0);">Politique de confidentialité</a></div>
+                <div><a href="javascript:void(0);">Pour les professionnels</a></div>
+                <div><a href="javascript:void(0);">Politique de retour</a></div>
+              </div>
+
+              <!-- Nos Magasins Section -->
+              <div class="col-md-4">
+                <h6 class="mb-3 font-weight-bold">NOS MAGASINS</h6>
+                <div class="text_n_title d-flex gap-3 mb-3">
+                  <div class="ctr_icon1">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div class="text_ctr">
+                    <h6>Casablanca - 2 Mars</h6>
+                    <p class="text-white">6 Rue Abdeslam Khattabi, 2 Mars, Quartier Mers Sultan - Casablanca</p>
+                  </div>
+                </div>
+                <div class="text_n_title d-flex gap-3">
+                  <div class="ctr_icon1">
+                    <i class="fa-solid fa-location-dot"></i>
+                  </div>
+                  <div class="text_ctr">
+                    <h6>Rabat - Océan</h6>
+                    <p class="text-white">Angle Av Mokawama et Av Maghreb Arabi Immeuble 74, Magasin, N° 81 Océan, Rabat
+                      10050</p>
+                  </div>
+                </div>
+
+                <!-- Méthodes de paiement sous "Nos Magasins" -->
+                <div class="pm_methods mt-4">
+                  <h6 class="mb-3 font-weight-bold">MODE PAIEMENT</h6>
+                  <span class="d-inline-block bg-white border rounded p-1">
+                    <img class="max-width-5"
+                      src="https://transvelo.github.io/electro-html/2.0/assets/img/100X60/img1.jpg"
+                      alt="Image Description" />
+                  </span>
+                  <span class="d-inline-block bg-white border rounded p-1">
+                    <img class="max-width-5"
+                      src="https://transvelo.github.io/electro-html/2.0/assets/img/100X60/img2.jpg"
+                      alt="Image Description" />
+                  </span>
+                  <span class="d-inline-block bg-white border rounded p-1">
+                    <img class="max-width-5"
+                      src="https://transvelo.github.io/electro-html/2.0/assets/img/100X60/img3.jpg" alt="CMI Logo" />
+                  </span>
+                  <span class="d-inline-block bg-white border rounded p-1">
+                    <img class="max-width-5"
+                      src="https://transvelo.github.io/electro-html/2.0/assets/img/100X60/img4.jpg" alt="Amana Logo" />
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr class="my-2" style="border-top: 1px solid #ffffff; margin-top: 1000px; margin-bottom: -200px;" />
+    <div class="bg-dark text-white py-2">
+      <div class="container">
+        <div class="flex-center-between d-block d-md-flex">
+          <div class="mb-3 mb-md- text-white">Copyright© 2025<a href="#" class="font-weight-bold text-white">NETHUB
+              SARL</a> - Tous droits réservés.</div>
+          <div class="d-flex align-items-center justify-content-end my-4 my-md-4">
+            <p class="font-weight-bold mb-0 mr-3">Suivez-nous sur :</p>
+            <ul class="list-inline mb-0 opacity-7 d-flex">
+              <li class="list-inline-item mr-0">
+                <a class="btn font-size-20 btn-icon btn-soft-dark text-white btn-bg-transparent "
+                  href="https://www.facebook.com/" target="_blank">
+                  <span class="fab fa-facebook-f btn-icon__inner"></span>
+                </a>
+              </li>
+              <li class="list-inline-item mr-0">
+                <a class="btn font-size-20 btn-icon btn-soft-dark text-white btn-bg-transparent "
+                  href="https://www.instagram.com/" target="_blank">
+                  <span class="fab fa-instagram btn-icon__inner"></span>
+                </a>
+              </li>
+              <li class="list-inline-item mr-0">
+                <a class="btn font-size-20 btn-icon btn-soft-dark text-white btn-bg-transparent "
+                  href="https://www.linkedin.com/" target="_blank">
+                  <span class="fab fa-linkedin btn-icon__inner"></span>
+                </a>
+              </li>
+              <li class="list-inline-item mr-0">
+                <a class="btn font-size-20 btn-icon btn-soft-dark text-white btn-bg-transparent "
+                  href="https://twitter.com/" target="_blank">
+                  <span class="fab fa-twitter btn-icon__inner"></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/zooming@2.1.1/dist/zooming.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@3.0.0-beta.6/dist/aos.js"></script>
+
+  <script src="./assets/catalog.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      YamahaCatalog.init('product');
+    });
+  </script>
+</body>
+
+</html>
